@@ -15,7 +15,7 @@
 
 ---
 
-## 📌 Table of Contents
+## 📌 Table of Content
 
 - [Problem Statement](#-problem-statement)
 - [Project Overview](#-project-overview)
